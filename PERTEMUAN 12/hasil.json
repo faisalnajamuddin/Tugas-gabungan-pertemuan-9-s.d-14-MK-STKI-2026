@@ -1,0 +1,155 @@
+[
+  {
+    "query": "remaja jadi suka berantem setelah main permainan daring",
+    "bm25_top": [],
+    "dense_top": [
+      [
+        "D2",
+        0.585
+      ],
+      [
+        "D8",
+        0.352
+      ],
+      [
+        "D9",
+        0.29
+      ]
+    ],
+    "relevan": [
+      {
+        "doc": "D2",
+        "judul": "Pengaruh game online Free Fire terhadap perilaku agresif siswa SMKN 2 Gowa",
+        "bm25_skor": 0.0,
+        "bm25_rank": 1,
+        "bm25_menemukan": false,
+        "dense_skor": 0.5848496556282043,
+        "dense_menemukan": true,
+        "kata_query_ada_di_dokumen": [],
+        "kata_query_tidak_ada": [
+          "berantem",
+          "daring",
+          "main",
+          "permainan",
+          "remaja",
+          "suka"
+        ],
+        "alasan": "'permainan daring' = 'game online'; 'suka berantem' = 'perilaku agresif'; 'remaja' = siswa SMK."
+      }
+    ],
+    "dense_only": [
+      "D2",
+      "D8",
+      "D9"
+    ]
+  },
+  {
+    "query": "cara foto rontgen kepala dibaca otomatis oleh komputer",
+    "bm25_top": [
+      [
+        "D6",
+        3.368
+      ],
+      [
+        "D8",
+        1.382
+      ],
+      [
+        "D9",
+        0.962
+      ]
+    ],
+    "dense_top": [
+      [
+        "D10",
+        0.362
+      ],
+      [
+        "D9",
+        0.301
+      ],
+      [
+        "D7",
+        0.299
+      ]
+    ],
+    "relevan": [
+      {
+        "doc": "D4",
+        "judul": "Segmentasi citra sinusitis dengan U-Net + Haar DWT + Transformer",
+        "bm25_skor": 0.0,
+        "bm25_rank": 6,
+        "bm25_menemukan": false,
+        "dense_skor": 0.24160057306289673,
+        "dense_menemukan": false,
+        "kata_query_ada_di_dokumen": [],
+        "kata_query_tidak_ada": [
+          "dibaca",
+          "foto",
+          "kepala",
+          "komputer",
+          "otomatis",
+          "rontgen"
+        ],
+        "alasan": "'foto rontgen kepala dibaca komputer' = segmentasi citra medis sinusitis dengan deep learning (U-Net) untuk Computer-Aided Diagnosis; kata 'rontgen' dan 'kepala' tidak pernah muncul."
+      }
+    ],
+    "dense_only": [
+      "D10",
+      "D7"
+    ]
+  },
+  {
+    "query": "mengatur lampu dan kunci pintu dari jauh pakai hp",
+    "bm25_top": [
+      [
+        "D7",
+        7.528
+      ],
+      [
+        "D6",
+        1.478
+      ]
+    ],
+    "dense_top": [
+      [
+        "D7",
+        0.492
+      ],
+      [
+        "D6",
+        0.259
+      ],
+      [
+        "D5",
+        0.183
+      ]
+    ],
+    "relevan": [
+      {
+        "doc": "D7",
+        "judul": "Kontrol lampu dan pengaman pintu rumah dengan kamera ESP32 dan aplikasi Android",
+        "bm25_skor": 7.528284187633366,
+        "bm25_rank": 1,
+        "bm25_menemukan": true,
+        "dense_skor": 0.4919408857822418,
+        "dense_menemukan": true,
+        "kata_query_ada_di_dokumen": [
+          "jauh",
+          "lampu",
+          "pintu"
+        ],
+        "kata_query_tidak_ada": [
+          "hp",
+          "kunci",
+          "mengatur",
+          "pakai"
+        ],
+        "alasan": "Query kontrol: kata kunci 'lampu', 'pintu', 'jauh' muncul langsung di D7, jadi BM25 pun seharusnya cukup."
+      }
+    ],
+    "dense_only": [
+      "D5"
+    ]
+  }
+]
