@@ -1,6 +1,0 @@
-Metode,Hit@1,Hit@3,MRR,Ctx Precision@3,Ctx Recall@3
-BM25,0.778,1.0,0.889,0.667,1.0
-Dense,0.778,1.0,0.889,0.519,1.0
-Hybrid (RRF),0.889,1.0,0.944,0.519,1.0
-Hybrid + Rerank,1.0,1.0,1.0,0.593,1.0
-Penuh (+Rewrite),1.0,1.0,1.0,0.556,1.0

@@ -1,8 +1,0 @@
-{
- "dense_mode": "sentence-transformers (paraphrase-multilingual-MiniLM-L12-v2)",
- "rerank_mode": "cross-encoder (mmarco-mMiniLMv2-L12-H384-v1)",
- "generator": "ekstraktif-offline",
- "n_docs": 20,
- "n_chunks": 41,
- "top_k_context": 3
-}
