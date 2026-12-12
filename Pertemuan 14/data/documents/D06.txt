@@ -1,0 +1,5 @@
+Pembayaran UKT
+
+Uang Kuliah Tunggal (UKT) merupakan biaya pendidikan yang dibayarkan sesuai ketetapan mahasiswa. Informasi nominal, periode pembayaran, kanal pembayaran, dan kebijakan keringanan harus dilihat pada tagihan dan pengumuman resmi yang berlaku. Dataset demo ini tidak memuat nominal UKT resmi.
+
+Catatan: materi demonstrasi tugas, bukan ketetapan resmi UNM.
