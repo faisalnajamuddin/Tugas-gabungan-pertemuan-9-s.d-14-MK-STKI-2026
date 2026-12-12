@@ -1,0 +1,99 @@
+{
+ "backend": "LSA proksi (TF-IDF+SVD) - BUKAN SBERT",
+ "hasil": [
+  {
+   "query": "apakah chatgpt bikin mahasiswa malas dan ketergantungan",
+   "relevan": {
+    "6": 3,
+    "9": 3,
+    "8": 1,
+    "7": 1
+   },
+   "bm25": [
+    9,
+    6,
+    7
+   ],
+   "dense": [
+    8,
+    9,
+    6
+   ],
+   "hanya_dense": [
+    8
+   ],
+   "skor_bm25": {
+    "9": 2.82,
+    "6": 2.69,
+    "7": 1.25
+   },
+   "skor_dense": {
+    "8": 0.87,
+    "9": 0.81,
+    "6": 0.77
+   }
+  },
+  {
+   "query": "belajar pakai proyek bagus nggak buat anak smk",
+   "relevan": {
+    "0": 3,
+    "1": 2,
+    "2": 3,
+    "3": 3
+   },
+   "bm25": [
+    2,
+    3,
+    1
+   ],
+   "dense": [
+    2,
+    3,
+    0
+   ],
+   "hanya_dense": [
+    0
+   ],
+   "skor_bm25": {
+    "2": 3.05,
+    "3": 1.62,
+    "1": 1.27
+   },
+   "skor_dense": {
+    "2": 0.92,
+    "3": 0.91,
+    "0": 0.8
+   }
+  },
+  {
+   "query": "mahasiswa cemas ngerjain skripsi gimana solusinya",
+   "relevan": {
+    "4": 3,
+    "5": 3
+   },
+   "bm25": [
+    5,
+    4,
+    8
+   ],
+   "dense": [
+    5,
+    4,
+    9
+   ],
+   "hanya_dense": [
+    9
+   ],
+   "skor_bm25": {
+    "5": 2.86,
+    "4": 2.49,
+    "8": 0.79
+   },
+   "skor_dense": {
+    "5": 0.83,
+    "4": 0.75,
+    "9": 0.36
+   }
+  }
+ ]
+}

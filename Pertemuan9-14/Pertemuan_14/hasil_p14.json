@@ -1,0 +1,267 @@
+{
+ "ringkas": {
+  "mode_generator": "ekstraktif",
+  "dense": "LSA proksi (TF-IDF+SVD) - BUKAN SBERT",
+  "reranker": "Rerank-proksi (rata-rata skor BM25+dense) - BUKAN Cross-Encoder",
+  "context_recall": 0.95,
+  "context_precision": 0.3333333333333333,
+  "hit_top3": 1.0,
+  "fakta_lengkap": 0.9,
+  "hit_bm25": 1.0,
+  "hit_dense": 1.0
+ },
+ "hasil": [
+  {
+   "pertanyaan": "Berapa batas SKS untuk mahasiswa baru?",
+   "gold": [
+    0
+   ],
+   "top3": [
+    0,
+    9,
+    3
+   ],
+   "bm25_top3": [
+    0,
+    9,
+    3
+   ],
+   "dense_top3": [
+    0,
+    10,
+    9
+   ],
+   "jawaban": "Mahasiswa baru pada semester 1 maksimal mengambil 20 SKS. Ujian skripsi dapat diikuti mahasiswa yang telah lulus minimal 130 SKS dan memiliki indeks prestasi kumulatif minimal 2,00. (Sumber: Pedoman Akademik 2026 hal. 4; Pedoman Skripsi 2026 hal. 4)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Kapan batas pengisian KRS semester Genap 2026/2027?",
+   "gold": [
+    1
+   ],
+   "top3": [
+    1,
+    3,
+    19
+   ],
+   "bm25_top3": [
+    1,
+    19,
+    3
+   ],
+   "dense_top3": [
+    1,
+    3,
+    12
+   ],
+   "jawaban": "Pengisian KRS semester Genap 2026/2027 dibuka pada 2 sampai 15 Februari 2027. Mahasiswa yang tidak mengisi KRS sampai batas akhir dianggap cuti akademik pada semester berjalan. (Sumber: Kalender Akademik 2026/2027 hal. 2; Pedoman Akademik 2026 hal. 7)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Bagaimana cara mengurus KRS yang telat dan berapa dendanya?",
+   "gold": [
+    2
+   ],
+   "top3": [
+    1,
+    3,
+    2
+   ],
+   "bm25_top3": [
+    1,
+    3,
+    2
+   ],
+   "dense_top3": [
+    1,
+    3,
+    2
+   ],
+   "jawaban": "Pengisian KRS semester Genap 2026/2027 dibuka pada 2 sampai 15 Februari 2027. Perkuliahan dimulai setelah masa pengisian KRS berakhir. (Sumber: Kalender Akademik 2026/2027 hal. 2)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": false
+  },
+  {
+   "pertanyaan": "Apa akibatnya kalau tidak mengisi KRS sama sekali?",
+   "gold": [
+    3
+   ],
+   "top3": [
+    3,
+    2,
+    1
+   ],
+   "bm25_top3": [
+    3,
+    2,
+    4
+   ],
+   "dense_top3": [
+    3,
+    2,
+    1
+   ],
+   "jawaban": "Mahasiswa yang tidak mengisi KRS sampai batas akhir dianggap cuti akademik pada semester berjalan. Mahasiswa yang terlambat mengisi KRS dikenai denda Rp 50.000 per hari dan wajib melapor ke BAAK. (Sumber: Pedoman Akademik 2026 hal. 7; Pedoman Akademik 2026 hal. 6)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Apa saja syarat untuk wisuda?",
+   "gold": [
+    4,
+    14
+   ],
+   "top3": [
+    4,
+    6,
+    5
+   ],
+   "bm25_top3": [
+    4,
+    6,
+    5
+   ],
+   "dense_top3": [
+    6,
+    5,
+    4
+   ],
+   "jawaban": "Syarat wisuda: mengunggah jurnal ke SINTA, memperoleh surat bebas pustaka, dan mengisi tracer study alumni. Pendaftaran wisuda yang melewati batas waktu hanya dapat diikuti pada periode wisuda berikutnya. (Sumber: Panduan Wisuda UNM 2026 hal. 3; Panduan Wisuda UNM 2026 hal. 6)",
+   "context_recall": 0.5,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Berapa biaya wisuda?",
+   "gold": [
+    5
+   ],
+   "top3": [
+    5,
+    6,
+    4
+   ],
+   "bm25_top3": [
+    5,
+    6,
+    4
+   ],
+   "dense_top3": [
+    5,
+    6,
+    4
+   ],
+   "jawaban": "Biaya wisuda sebesar Rp 1.500.000 dan dibayarkan melalui bank mitra sebelum batas pendaftaran wisuda. Pendaftaran wisuda yang melewati batas waktu hanya dapat diikuti pada periode wisuda berikutnya. (Sumber: Panduan Wisuda UNM 2026 hal. 5; Panduan Wisuda UNM 2026 hal. 6)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Bagaimana kalau telat daftar wisuda?",
+   "gold": [
+    6
+   ],
+   "top3": [
+    6,
+    5,
+    4
+   ],
+   "bm25_top3": [
+    6,
+    5,
+    4
+   ],
+   "dense_top3": [
+    6,
+    5,
+    4
+   ],
+   "jawaban": "Pendaftaran wisuda yang melewati batas waktu hanya dapat diikuti pada periode wisuda berikutnya. Biaya wisuda sebesar Rp 1.500.000 dan dibayarkan melalui bank mitra sebelum batas pendaftaran wisuda. (Sumber: Panduan Wisuda UNM 2026 hal. 6; Panduan Wisuda UNM 2026 hal. 5)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Siapa dosen pembimbing skripsi dan berapa kali konsultasi?",
+   "gold": [
+    8
+   ],
+   "top3": [
+    8,
+    9,
+    14
+   ],
+   "bm25_top3": [
+    8,
+    14,
+    9
+   ],
+   "dense_top3": [
+    8,
+    9,
+    16
+   ],
+   "jawaban": "Skripsi dibimbing oleh dua dosen pembimbing. Mahasiswa wajib berkonsultasi minimal delapan kali sebelum ujian skripsi. (Sumber: Pedoman Skripsi 2026 hal. 2)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Berapa IPK minimal untuk beasiswa prestasi?",
+   "gold": [
+    10
+   ],
+   "top3": [
+    10,
+    9,
+    0
+   ],
+   "bm25_top3": [
+    10,
+    9,
+    11
+   ],
+   "dense_top3": [
+    10,
+    9,
+    0
+   ],
+   "jawaban": "Beasiswa prestasi diberikan kepada mahasiswa dengan indeks prestasi kumulatif minimal 3,50 dan tidak sedang menerima beasiswa lain. Ujian skripsi dapat diikuti mahasiswa yang telah lulus minimal 130 SKS dan memiliki indeks prestasi kumulatif minimal 2,00. (Sumber: Panduan Beasiswa 2026 hal. 1; Pedoman Skripsi 2026 hal. 4)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  },
+  {
+   "pertanyaan": "Berapa kali boleh cuti akademik?",
+   "gold": [
+    12
+   ],
+   "top3": [
+    3,
+    12,
+    8
+   ],
+   "bm25_top3": [
+    3,
+    12,
+    8
+   ],
+   "dense_top3": [
+    12,
+    3,
+    1
+   ],
+   "jawaban": "Mahasiswa yang tidak mengisi KRS sampai batas akhir dianggap cuti akademik pada semester berjalan. Cuti akademik diajukan paling lambat dua minggu sebelum perkuliahan dimulai dan maksimal dua semester selama masa studi. (Sumber: Pedoman Akademik 2026 hal. 7; Pedoman Cuti Akademik hal. 1)",
+   "context_recall": 1.0,
+   "context_precision": 0.3333333333333333,
+   "fakta_lengkap": true
+  }
+ ],
+ "prompt": "Kamu adalah Chatbot Layanan Akademik UNM.\nGunakan HANYA informasi dari Konteks di bawah ini untuk menjawab.\nJika jawaban tidak ada di Konteks, katakan: \"Maaf, informasi itu tidak ada di dokumen yang saya punya. Silakan hubungi BAAK di baak@unm.ac.id.\"\nJangan menambahkan informasi dari pengetahuanmu sendiri. Jawab maksimal tiga poin, lalu sebutkan sumber di akhir jawaban.\n\nKonteks:\n{konteks}\n\nPertanyaan: {pertanyaan}\nJawaban:"
+}
