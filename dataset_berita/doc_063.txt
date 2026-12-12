@@ -1,0 +1,3 @@
+JUDUL: Tim Tanggap Insiden Siber Nasional Latih Kesiapsiagaan Infrastruktur Kritis
+KATEGORI: Keamanan Siber
+ISI: Jakarta - Badan keamanan siber menyelenggarakan simulasi pertahanan serangan siber lintas sektor energi, perbankan, dan telekomunikasi. Latihan respons cepat ini bertujuan memastikan pemulihan sistem layanan publik berlangsung singkat apabila terjadi gangguan keamanan digital.

@@ -1,0 +1,3 @@
+JUDUL: Sistem Lampu Lalu Lintas Pintar Berbasis AI Kurangi Kemacetan di Persimpangan
+KATEGORI: Transportasi & Infrastruktur
+ISI: Semarang - Dinas perhubungan menguji coba sistem pengendali lampu lalu lintas adaptif menggunakan kamera pengawas dan kecerdasan buatan. Durasi lampu hijau disesuaikan otomatis dengan kepadatan kendaraan sehingga antrean di persimpangan utama berkurang.

@@ -1,0 +1,3 @@
+JUDUL: Mahasiswa Teknik Informatika Raih Juara Lomba Data Science Tingkat Nasional
+KATEGORI: Pendidikan
+ISI: Surabaya - Tim mahasiswa ilmu komputer berhasil meraih juara pertama dalam kompetisi analisis data nasional berkat model klasifikasi teks berita yang akurat. Mereka memadukan teknik preprocessing bahasa Indonesia, pembobotan TF IDF, dan validasi silang berlapis.

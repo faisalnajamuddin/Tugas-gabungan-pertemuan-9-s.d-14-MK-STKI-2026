@@ -1,0 +1,3 @@
+JUDUL: Deteksi Anomali Lalu Lintas Jaringan Gunakan Algoritma Pembelajaran Mesin
+KATEGORI: Keamanan Siber
+ISI: Yogyakarta - Peneliti keamanan informasi mengembangkan sistem deteksi intrusi berbasis pembelajaran mesin untuk mengenali pola serangan DDoS secara otomatis. Model klasifikasi lalu lintas jaringan ini mampu memblokir paket berbahaya sebelum melumpuhkan server utama.

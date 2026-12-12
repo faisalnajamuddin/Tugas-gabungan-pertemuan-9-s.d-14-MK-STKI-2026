@@ -1,0 +1,3 @@
+JUDUL: Ancaman Ransomware Meningkat Perusahaan Wajib Perkuat Sistem Keamanan Siber
+KATEGORI: Keamanan Siber
+ISI: Jakarta - Pakar keamanan siber mengingatkan instansi pemerintah dan perusahaan swasta untuk memperbarui sistem keamanan jaringan secara berkala. Pencadangan data terenkripsi secara luring dan segmentasi jaringan menjadi langkah penting mencegah serangan ransomware.

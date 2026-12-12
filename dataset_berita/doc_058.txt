@@ -1,0 +1,3 @@
+JUDUL: Sensor Kualitas Udara Berbasis IoT Dipasang di Puluhan Titik Kota Besar
+KATEGORI: Lingkungan & Energi
+ISI: Jakarta - Pemerintah provinsi memasang jaringan sensor kualitas udara real time untuk memantau kadar partikel halus PM2.5 di kawasan padat kendaraan. Data kualitas udara terbuka membantu warga mengatur aktivitas luar ruang dan mendorong penggunaan transportasi publik.

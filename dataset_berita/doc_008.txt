@@ -1,0 +1,3 @@
+JUDUL: Mesin Pencari Open Source Berbasis Indeks Terbalik Makin Diminati Pengembang
+KATEGORI: Teknologi & AI
+ISI: Yogyakarta - Komunitas pengembang perangkat lunak menggelar lokakarya pembangunan mesin pencari open source menggunakan struktur inverted index dan pencarian semantik. Pendekatan hybrid retrieval dinilai mampu menghadirkan hasil pencarian dokumen yang cepat sekaligus relevan terhadap maksud pengguna.

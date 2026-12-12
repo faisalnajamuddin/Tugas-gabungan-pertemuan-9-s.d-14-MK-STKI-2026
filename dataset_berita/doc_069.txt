@@ -1,0 +1,3 @@
+JUDUL: Kompetisi Capture The Flag Cetak Talenta Muda Ahli Keamanan Siber Indonesia
+KATEGORI: Keamanan Siber
+ISI: Depok - Ratusan mahasiswa informatika mengikuti kompetisi keamanan siber Capture The Flag yang menguji kemampuan forensik digital, kriptografi, dan eksploitasi web secara etis. Ajang ini menjawab tingginya kebutuhan tenaga profesional keamanan siber di industri.

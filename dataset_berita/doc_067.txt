@@ -1,0 +1,3 @@
+JUDUL: Audit Keamanan Kode Sumber Cegah Celah Injeksi SQL pada Aplikasi Web
+KATEGORI: Keamanan Siber
+ISI: Semarang - Perusahaan pengembang perangkat lunak menerapkan praktik DevSecOps dengan pemindaian kerentanan kode otomatis sebelum rilis produksi. Validasi input ketat dan penggunaan kueri terparameter menutup celah keamanan injeksi SQL serta kebocoran basis data.

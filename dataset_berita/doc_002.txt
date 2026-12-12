@@ -1,0 +1,3 @@
+JUDUL: Chip Komputasi Kuantum Generasi Baru Percepat Pemrosesan Data Besar
+KATEGORI: Teknologi & AI
+ISI: Bandung - Laboratorium perangkat keras memamerkan prototipe prosesor generasi baru yang mampu mempercepat komputasi data besar hingga ratusan kali lipat. Inovasi semikonduktor ini membuka peluang besar bagi riset kecerdasan buatan, simulasi cuaca, dan optimasi jaringan telekomunikasi nasional.

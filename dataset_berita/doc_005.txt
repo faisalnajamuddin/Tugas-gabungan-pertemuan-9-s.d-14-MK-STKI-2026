@@ -1,0 +1,3 @@
+JUDUL: Robot Pertanian Cerdas Mulai Diterapkan di Lahan Padi Sulawesi Selatan
+KATEGORI: Teknologi & AI
+ISI: Makassar - Petani modern di Sulawesi Selatan mulai menguji coba robot pertanian berbasis sensor IoT dan kecerdasan buatan. Perangkat otomatis ini memantau kelembapan tanah, mendeteksi hama tanaman padi, dan mengatur penyiraman presisi untuk meningkatkan hasil panen secara berkelanjutan.
