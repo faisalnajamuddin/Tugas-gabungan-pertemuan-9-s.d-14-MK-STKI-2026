@@ -1,0 +1,4 @@
+metode,P10,Recall,MAP
+Baseline,0.446,0.676,0.513
+Global,0.467,0.879,0.622
+PRF,0.442,0.684,0.493

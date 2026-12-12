@@ -1,0 +1,5 @@
+,Hit@3,MRR,Context Precision,Context Recall
+BM25,1.0,1.0,0.333,0.944
+Dense,1.0,1.0,0.333,0.944
+Hybrid (RRF),1.0,1.0,0.333,0.944
+Hybrid+Rerank,1.0,0.944,0.333,0.944

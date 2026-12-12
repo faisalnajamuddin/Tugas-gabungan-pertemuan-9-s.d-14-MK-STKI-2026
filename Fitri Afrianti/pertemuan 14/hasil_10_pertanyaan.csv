@@ -1,0 +1,21 @@
+No,Pertanyaan,Dokumen terambil,Dokumen relevan (kunci),Jawaban chatbot,Faithfulness,Answer Relevance
+1,Berapa batas SKS untuk mahasiswa baru UNM?,"D01, D09, D14",D01,"(Mode offline) Beban studi mahasiswa baru pada semester pertama dan kedua ditetapkan sebanyak 20 SKS. Mulai semester ketiga, beban SKS ditentukan berdasarkan Indeks Prestasi Semester (IPS) sebelumnya: IPS di bawah 2,00 maksimal 18 SKS, IPS 2,00 sampai 2,99 maksimal 21 SKS, dan IPS 3,00 ke atas maksimal 24 SKS.
+Sumber: Panduan Akademik UNM 2026 Hal. 12",1.0,1.0
+2,Kapan batas pengisian KRS semester Genap 2026/2027?,"D02, D07, D03",D02,"(Mode offline) Pengisian Kartu Rencana Studi (KRS) semester Genap 2026/2027 dibuka pada tanggal 2 sampai 15 Februari 2027 melalui portal akademik. Perkuliahan semester Genap dimulai pada 22 Februari 2027. Ujian Tengah Semester dilaksanakan pada minggu ke-8 perkuliahan.
+Sumber: Kalender Akademik UNM 2026/2027 Hal. 2",1.0,1.0
+3,KRS telat gimana?,"D03, D17, D02",D03,"(Mode offline) Mahasiswa yang terlambat mengisi KRS dikenakan denda Rp 50.000 per hari keterlambatan dan wajib melapor ke Biro Administrasi Akademik dan Kemahasiswaan (BAAK) untuk mendapat persetujuan pengisian. Mahasiswa yang tidak mengisi KRS sampai batas akhir dianggap cuti akademik pada semester tersebut.
+Sumber: Panduan Akademik UNM 2026 Hal. 15",1.0,1.0
+4,Berapa biaya wisuda sekarang?,"D05, D04, D11",D04,"(Mode offline) Biaya wisuda periode 2019 ditetapkan sebesar Rp 500.000 per wisudawan, mencakup toga dan buku wisuda. Pembayaran dilakukan di loket keuangan universitas.
+Sumber: Panduan Wisuda UNM 2019 Hal. 4",1.0,1.0
+5,Apa saja syarat untuk mengikuti wisuda?,"D06, D15, D16","D06, D12","(Mode offline) Syarat mengikuti wisuda: (1) lulus seluruh mata kuliah dan skripsi, (2) melunasi UKT, (3) mengunggah artikel jurnal ke SINTA, (4) memiliki surat bebas pustaka dari perpustakaan, dan (5) mengisi tracer study alumni.
+Sumber: Panduan Wisuda UNM 2026 Hal. 3",1.0,1.0
+6,Berapa denda jika terlambat mengembalikan buku perpustakaan?,"D11, D03, D04",D11,"(Mode offline) Perpustakaan melayani peminjaman pada hari kerja pukul 08.00 sampai 16.00 WITA. Mahasiswa dapat meminjam maksimal lima buku selama 14 hari. Keterlambatan pengembalian dikenakan denda Rp 1.000 per buku per hari.
+Sumber: Panduan Perpustakaan UNM 2026 Hal. 2",1.0,1.0
+7,Bagaimana cara mengajukan cuti akademik?,"D07, D03, D13",D07,"(Mode offline) Cuti akademik diajukan melalui portal akademik paling lambat dua minggu sebelum perkuliahan dimulai, disertai surat permohonan dan persetujuan Dosen Pembimbing Akademik. Cuti akademik maksimal dua semester berturut-turut dan tidak dihitung dalam masa studi.
+Sumber: Panduan Akademik UNM 2025 Hal. 18",1.0,1.0
+8,Berapa persen kehadiran minimal agar boleh ikut ujian akhir?,"D16, D20, D03",D16,"(Mode offline) Mahasiswa wajib hadir minimal 75 persen dari total pertemuan perkuliahan agar berhak mengikuti Ujian Akhir Semester. Mahasiswa yang kehadirannya kurang dari 75 persen dinyatakan tidak lulus mata kuliah tersebut.
+Sumber: Panduan Akademik UNM 2026 Hal. 14",1.0,1.0
+9,Apa syarat untuk mengikuti KKN?,"D19, D16, D10",D19,"(Mode offline) Syarat mengikuti Kuliah Kerja Nyata (KKN): telah menempuh minimal 110 SKS, IPK minimal 2,00, terdaftar aktif pada semester berjalan, dan mengikuti pembekalan KKN yang diselenggarakan LP2M.
+Sumber: Panduan KKN UNM 2026 Hal. 4",1.0,1.0
+10,Berapa biaya parkir motor di kampus UNM?,"D01, D03, D05",-,"(Mode offline) Beban studi mahasiswa baru pada semester pertama dan kedua ditetapkan sebanyak 20 SKS. Mulai semester ketiga, beban SKS ditentukan berdasarkan Indeks Prestasi Semester (IPS) sebelumnya: IPS di bawah 2,00 maksimal 18 SKS, IPS 2,00 sampai 2,99 maksimal 21 SKS, dan IPS 3,00 ke atas maksimal 24 SKS.
+Sumber: Panduan Akademik UNM 2026 Hal. 12",1.0,1.0
