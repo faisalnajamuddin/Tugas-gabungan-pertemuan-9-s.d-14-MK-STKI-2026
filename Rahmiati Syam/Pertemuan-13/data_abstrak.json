@@ -1,0 +1,82 @@
+[
+  {
+    "id": "D01",
+    "title": "Pengembangan Sistem Informasi Pelayanan Kesehatan Berbasis Web di Puskesmas Samata Kabupaten Gowa",
+    "authors": "Ainun Haurul Jannah, Ruslan, Fathahillah",
+    "journal": "INTEC Journal, Vol. 1 No. 3, 2022",
+    "abstract": "Penelitian ini merupakan penelitian dan pengembangan yang bertujuan mengetahui hasil pengembangan sistem informasi pelayanan kesehatan berbasis web di Puskesmas Samata Kabupaten Gowa, tanggapan pengguna, serta kelayakan sistem berdasarkan ISO/IEC 25010. Model pengembangan yang digunakan adalah prototyping. Data dikumpulkan melalui observasi, wawancara, dan kuesioner, kemudian dianalisis secara deskriptif. Pengujian mencakup functional suitability, portability, usability, performance efficiency, reliability, security, compatibility, dan maintainability. Hasil pengujian menunjukkan sistem layak digunakan dan sesuai dengan standar ISO/IEC 25010.",
+    "url": "https://ojs.unm.ac.id/intec/article/download/40333/19130"
+  },
+  {
+    "id": "D02",
+    "title": "Pengembangan Sistem Informasi Manajemen Tata Usaha (SIMTU) Jurusan Teknik Informatika dan Komputer",
+    "authors": "Alimuddin Sa’ban Miru, Sanatang, Matius Rimbe",
+    "journal": "INTEC Journal, Vol. 2 No. 2, 2023",
+    "abstract": "Penelitian ini bertujuan menghasilkan Sistem Informasi Manajemen Tata Usaha Jurusan Teknik Informatika dan Komputer (SIMTU JTIK) dan mengetahui kualitasnya berdasarkan ISO 25010. Penelitian menggunakan model prototyping melalui tahapan analisis kebutuhan, membangun dan mengevaluasi prototipe, pengkodean, pengujian, evaluasi sistem, dan penggunaan. Data diperoleh melalui observasi, studi literatur, wawancara, dan kuesioner. Hasil penelitian menunjukkan SIMTU JTIK berhasil dibangun dan memenuhi aspek functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, dan portability sehingga layak diimplementasikan.",
+    "url": "https://ojs.unm.ac.id/intec/article/download/46912/21886"
+  },
+  {
+    "id": "D03",
+    "title": "Pengembangan Sistem Informasi Bimbingan Akademik untuk Memantau Perkembangan Mahasiswa di JTIK",
+    "authors": "Ruslan, Muliadi, Ulantari Suhal",
+    "journal": "Jurnal MediaTIK, Vol. 6 No. 3, 2023",
+    "abstract": "Penelitian ini bertujuan mengembangkan sistem informasi bimbingan akademik bagi pembimbing akademik untuk memantau perkembangan mahasiswa di Jurusan Teknik Informatika dan Komputer. Penelitian menggunakan metode Research and Development dengan model waterfall dan pengujian standar kualitas ISO 25010 yang berfokus pada empat karakteristik. Hasil pengujian menunjukkan sistem sangat layak berdasarkan functional suitability, memiliki nol error pada reliability, dapat berjalan pada perangkat dan browser berbeda berdasarkan portability, serta memperoleh nilai usability 92 persen dari penilaian dosen dan mahasiswa dengan kategori sangat baik.",
+    "url": "https://ojs.unm.ac.id/mediaTIK/article/download/56942/25510"
+  },
+  {
+    "id": "D04",
+    "title": "Pengembangan Sistem Informasi Stock Opname Berbasis Web pada Laboratorium Pendidikan Teknik Elektro UNM",
+    "authors": "Mahmud Aqsha, Al Imran, Udin Sidik Sidin",
+    "journal": "Jurnal MediaTIK, Vol. 5 No. 3, 2022",
+    "abstract": "Penelitian pengembangan ini bertujuan menghasilkan sistem informasi stock opname berbasis web pada Laboratorium Jurusan Pendidikan Teknik Elektro UNM dan menguji kualitasnya menggunakan ISO 25010. Model pengembangan yang digunakan adalah prototype. Data dikumpulkan melalui dokumentasi, wawancara, dan angket. Instrumen divalidasi oleh dua ahli dan sistem divalidasi oleh dua ahli sistem. Hasil pengujian menunjukkan aspek functional suitability memperoleh skor 100 persen, reliability dan performance efficiency memenuhi standar, maintainability memenuhi standar, serta usability memperoleh penilaian 94,36 persen dalam kategori sangat baik.",
+    "url": "https://ojs.unm.ac.id/mediaTIK/article/download/37586/17433"
+  },
+  {
+    "id": "D05",
+    "title": "Sistem Informasi Keuangan Berbasis Web Menggunakan Pendekatan Agile",
+    "authors": "Andika Isma, Aldy Kurniawan Muhlis, Ardiansyah, Asriayani, Della Fadhilatunisa",
+    "journal": "Jurnal MediaTIK, Vol. 6 No. 3, 2023",
+    "abstract": "Penelitian ini membahas sistem informasi keuangan berbasis web untuk CV Speed Komputer. Sebelumnya, pencatatan transaksi dan pembuatan laporan keuangan dilakukan secara manual menggunakan nota, buku penjualan, lembar kerja, dan dokumen fisik sehingga berisiko menimbulkan kesalahan serta menyulitkan pelacakan data. Sistem berbasis web dikembangkan untuk mempermudah pencatatan dan perhitungan transaksi serta penyusunan laporan keuangan. Pengembangan sistem menggunakan metode Agile, yaitu pendekatan dengan siklus aktivitas yang lebih spesifik dalam menganalisis dan merancang sistem.",
+    "url": "https://ojs.unm.ac.id/mediaTIK/article/download/53032/23564"
+  },
+  {
+    "id": "D06",
+    "title": "Pengembangan Sistem Informasi Beasiswa Berbasis Web pada JTIK FT UNM",
+    "authors": "Sanatang, Massikki",
+    "journal": "Jurnal Media Elektrik, Vol. 18 No. 3, 2021",
+    "abstract": "Penelitian ini bertujuan mengembangkan sistem informasi beasiswa berbasis web pada Jurusan Teknik Informatika dan Komputer Universitas Negeri Makassar serta mengetahui hasil pengujiannya berdasarkan standar ISO 25010. Penelitian menggunakan model pengembangan prototype. Pengumpulan data dilakukan melalui wawancara, dokumentasi, dan angket. Pengujian berfokus pada functional suitability, performance efficiency, usability, security, dan portability. Hasil pengujian menunjukkan sistem dapat diterima dari aspek functional suitability, waktu pemuatan kurang dari sepuluh detik, usability mencapai 88,23 persen dengan kategori sangat layak, tingkat keamanan medium, dan berhasil diuji pada enam perangkat serta browser.",
+    "url": "https://ojs.unm.ac.id/mediaelektrik/article/download/26123/13181"
+  },
+  {
+    "id": "D07",
+    "title": "Rancang Bangun Sistem Informasi Manajemen Kearsipan Berbasis Website pada Bidang Kemahasiswaan dan Alumni UNM",
+    "authors": "Syamsul Rijal Ismail dkk.",
+    "journal": "HUMAN: South Asean Journal of Social Studies, Vol. 4 No. 1, 2024",
+    "abstract": "Penelitian ini bertujuan mengevaluasi pengembangan sistem informasi pengarsipan persuratan di bidang Kemahasiswaan dan Alumni Universitas Negeri Makassar. Metode yang digunakan adalah Research and Development dengan model prototyping. Data dikumpulkan melalui wawancara, kuesioner, dan pengujian perangkat lunak untuk mengukur kualitas sistem. Hasil penelitian menunjukkan sistem informasi pengarsipan persuratan SI-AKAN mampu memfasilitasi pengarsipan bagi admin, pegawai, dan pimpinan. Validasi sistem memberikan hasil memuaskan, sedangkan kepraktisan dan efektivitas diukur melalui usability, reliability, portability, dan performance efficiency. Respons pengguna secara umum positif.",
+    "url": "https://ojs.unm.ac.id/human/article/download/64720/27958"
+  },
+  {
+    "id": "D08",
+    "title": "Development Executive Summary Sistem Informasi Kepegawaian Berbasis Android untuk Pimpinan UNM",
+    "authors": "Muhammad Agung, Nikmah",
+    "journal": "JESSI, Vol. 2 No. 2, 2021",
+    "abstract": "Penelitian ini dilakukan untuk mengembangkan aplikasi yang memudahkan pimpinan melihat laporan executive summary kepegawaian UNM sehingga meningkatkan efisiensi pimpinan dalam memperoleh ringkasan laporan kepegawaian. Aplikasi dikembangkan menggunakan framework Flutter agar dapat berjalan pada sistem operasi Android dan iOS. Model ISO 9126 digunakan untuk menguji keandalan aplikasi. Aplikasi divalidasi oleh pakar konten dan responden melalui pengujian usability. Hasil pengembangan memperoleh penilaian layak dari pakar sebesar 93,3 persen dan penilaian sangat tinggi dari responden sebesar 85 persen.",
+    "url": "https://ojs.unm.ac.id/JESSI/article/download/23409/12186"
+  },
+  {
+    "id": "D09",
+    "title": "Penambahan Fitur Google Analytic pada Website Program Studi Pendidikan Vokasi Keteknikan Pascasarjana UNM",
+    "authors": "Purnamawati, Muhammad Akil, Nuridayanti",
+    "journal": "Prosiding Seminar Nasional Lembaga Penelitian UNM",
+    "abstract": "Tulisan ini mengkaji pengembangan sistem informasi berbasis website pada Program Studi Pendidikan Vokasi Keteknikan sejak tahun 2022. Website sebelumnya telah digunakan sebagai sarana informasi, tetapi belum memberikan dampak signifikan sebagai pusat sistem informasi yang efisien. Penelitian berfokus pada penambahan fitur Google Analytics untuk menghasilkan laporan tentang perilaku pengunjung website sehingga pengelola dapat melakukan evaluasi yang lebih mendalam terhadap penggunaan situs.",
+    "url": "https://ojs.unm.ac.id/semnaslemlit/article/view/54850"
+  },
+  {
+    "id": "D10",
+    "title": "Pelatihan Sistem Informasi Akademik (SIAKAD) pada Digitalisasi Kampus",
+    "authors": "Zulqifli Alqadri, Munawwarah, Zuhrah Adminira",
+    "journal": "Inovasi: Jurnal Hasil Pengabdian Masyarakat, Vol. 3 No. 2, 2023",
+    "abstract": "Digitalisasi kampus merupakan kebutuhan dalam menghadapi tuntutan zaman modern. Proses ini memanfaatkan teknologi informasi untuk mengubah cara lembaga pendidikan tinggi beroperasi. Salah satu manfaat digitalisasi adalah menggantikan proses manual dengan sistem otomatis sehingga dapat meningkatkan efisiensi administrasi perguruan tinggi. Kegiatan ini bertujuan memberikan pengetahuan kepada dosen di STAI Yapnas Jeneponto mengenai cara menggunakan website Sistem Informasi Akademik (SIAKAD).",
+    "url": "https://ojs.unm.ac.id/inovasi/article/view/56593/0"
+  }
+]
