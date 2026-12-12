@@ -1,0 +1,3 @@
+JUDUL: Pelatihan Pemrograman Python untuk Guru SMA Tingkatkan Literasi Informatika
+KATEGORI: Pendidikan
+ISI: Bandung - Ratusan guru informatika mengikuti pelatihan intensif pemrograman Python, struktur data, dan algoritma dasar. Program peningkatan kompetensi guru ini bertujuan menyiapkan siswa menghadapi era otomatisasi dan industri perangkat lunak.

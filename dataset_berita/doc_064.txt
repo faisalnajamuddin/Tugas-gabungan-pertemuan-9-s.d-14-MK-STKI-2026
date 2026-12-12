@@ -1,0 +1,3 @@
+JUDUL: Perlindungan Data Pribadi Jadi Kewajiban Utama Platform Perdagangan Elektronik
+KATEGORI: Keamanan Siber
+ISI: Bandung - Regulasi perlindungan data pribadi mewajibkan penyelenggara sistem elektronik menerapkan enkripsi data pengguna dan audit keamanan berkala. Kepatuhan terhadap standar privasi meningkatkan kepercayaan konsumen dalam bertransaksi secara daring.

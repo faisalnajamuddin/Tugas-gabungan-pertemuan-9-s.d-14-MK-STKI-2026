@@ -1,0 +1,3 @@
+JUDUL: Keamanan Perangkat IoT Rumah Pintar Perlu Pembaruan Firmware Rutin
+KATEGORI: Keamanan Siber
+ISI: Medan - Kamera pengawas dan perangkat rumah pintar yang menggunakan kata sandi bawaan pabrik rentan dibajak menjadi jaringan botnet. Pengguna disarankan mengganti kredensial akses, memisahkan jaringan WiFi tamu, dan rutin memasang pembaruan firmware keamanan.

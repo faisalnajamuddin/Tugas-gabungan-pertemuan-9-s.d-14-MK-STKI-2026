@@ -1,0 +1,3 @@
+JUDUL: Otentikasi Dua Faktor Lindungi Akun Perbankan Digital dari Serangan Phishing
+KATEGORI: Keamanan Siber
+ISI: Surabaya - Kasus penipuan phishing melalui tautan pesan singkat palsu masih menjadi modus pencurian data pribadi terbanyak. Penggunaan otentikasi dua faktor, kata sandi kuat, dan kewaspadaan terhadap tautan mencurigakan sangat efektif melindungi akun perbankan digital.

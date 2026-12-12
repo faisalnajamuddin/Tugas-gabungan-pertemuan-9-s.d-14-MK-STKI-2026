@@ -1,0 +1,3 @@
+JUDUL: Waspada Aplikasi Berbahaya Berkedok Undangan Digital di Perangkat Android
+KATEGORI: Keamanan Siber
+ISI: Makassar - Kepolisian dan komunitas keamanan siber mengimbau masyarakat tidak mengunduh file instalasi APK dari sumber tidak resmi. Malware pencuri kode OTP sering menyamar sebagai undangan pernikahan atau resi pengiriman paket melalui aplikasi perpesanan.

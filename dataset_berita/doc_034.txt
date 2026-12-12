@@ -1,0 +1,3 @@
+JUDUL: Perpustakaan Digital Kampus Terapkan Mesin Pencari Skripsi Berbasis Semantik
+KATEGORI: Pendidikan
+ISI: Malang - Perpustakaan universitas memperbarui sistem katalog repositori tugas akhir dan skripsi mahasiswa menggunakan teknologi pencarian semantik dan indeks terbalik. Mahasiswa kini dapat menemukan referensi jurnal ilmiah dan skripsi relevan hanya dalam hitungan milidetik.

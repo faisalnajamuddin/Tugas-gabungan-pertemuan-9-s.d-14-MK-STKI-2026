@@ -1,0 +1,3 @@
+JUDUL: Aplikasi Belajar Interaktif Bantu Anak Daerah Terpencil Akses Materi Matematika
+KATEGORI: Pendidikan
+ISI: Kupang - Platform pendidikan digital yang dapat dijalankan secara luring mulai dimanfaatkan sekolah dasar di wilayah terpencil Nusa Tenggara Timur. Video animasi dan latihan soal adaptif meningkatkan minat belajar matematika dan literasi membaca siswa.

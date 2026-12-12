@@ -1,0 +1,3 @@
+JUDUL: Integrasi Transportasi Publik MRT LRT dan Bus Transjakarta Permudah Mobilitas
+KATEGORI: Transportasi & Infrastruktur
+ISI: Jakarta - Pengembangan sistem tiket terintegrasi memudahkan penumpang berpindah antar moda transportasi publik seperti MRT, LRT, kereta komuter, dan bus kota. Langkah ini mendorong warga beralih dari kendaraan pribadi guna mengurangi kemacetan lalu lintas harian.

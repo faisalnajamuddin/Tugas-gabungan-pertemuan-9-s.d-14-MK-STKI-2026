@@ -1,0 +1,3 @@
+JUDUL: Kriptografi Pasca Kuantum Mulai Dikaji untuk Amankan Transaksi Masa Depan
+KATEGORI: Keamanan Siber
+ISI: Jakarta - Akademisi kriptografi mulai menguji algoritma enkripsi tahan komputasi kuantum demi melindungi arsip rahasia dan transaksi finansial jangka panjang. Transisi standar keamanan siber dipersiapkan bertahap agar kompatibel dengan protokol internet modern.

@@ -1,0 +1,3 @@
+JUDUL: Pengembangan Kecerdasan Buatan Lokal untuk Analisis Bahasa Indonesia
+KATEGORI: Teknologi & AI
+ISI: Jakarta - Peneliti teknologi meluncurkan model kecerdasan buatan terbaru yang dirancang khusus untuk memahami bahasa Indonesia dan bahasa daerah. Sistem pemrosesan bahasa alami ini membantu mesin pencari akademis, chatbot layanan publik, dan ringkasan berita otomatis secara lebih akurat dan hemat komputasi.
