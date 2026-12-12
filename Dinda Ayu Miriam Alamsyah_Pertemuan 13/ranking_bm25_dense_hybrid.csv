@@ -1,0 +1,151 @@
+﻿Metode,Query,Rank,ID,Judul,Skor,Label relevansi
+BM25,Q1,1,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,3.6970299545637344,2
+BM25,Q1,2,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,1.6182340008035392,0
+BM25,Q1,3,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,1.6019622538069518,0
+BM25,Q1,4,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,1.5290731686551444,0
+BM25,Q1,5,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,1.4413795024413574,0
+BM25,Q1,6,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,1.3704530716182717,2
+BM25,Q1,7,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,1.170825325729657,0
+BM25,Q1,8,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.96831746161795,1
+BM25,Q1,9,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.7064778533543701,1
+BM25,Q1,10,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.5234996640027445,0
+BM25,Q2,1,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,14.773681998959166,2
+BM25,Q2,2,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,3.1110982549241246,0
+BM25,Q2,3,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,1.460865854596729,0
+BM25,Q2,4,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,1.2833728456395044,0
+BM25,Q2,5,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,1.2550404932325263,1
+BM25,Q2,6,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,1.2299775173571146,1
+BM25,Q2,7,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,1.170825325729657,0
+BM25,Q2,8,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,1.019382112436763,0
+BM25,Q2,9,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.8891569145950737,0
+BM25,Q2,10,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.7502441258917676,0
+BM25,Q3,1,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,15.990855034136349,2
+BM25,Q3,2,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,2.78577718389242,0
+BM25,Q3,3,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,1.4339263553901036,1
+BM25,Q3,4,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,1.231633062193426,0
+BM25,Q3,5,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,1.2144314831125123,1
+BM25,Q3,6,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,1.0662574394954736,0
+BM25,Q3,7,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,1.019382112436763,0
+BM25,Q3,8,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,1.019382112436763,0
+BM25,Q3,9,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,0.7805502171531047,0
+BM25,Q3,10,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.7502441258917676,0
+BM25,Q4,1,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,14.25258358353391,2
+BM25,Q4,2,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,11.606188070720979,2
+BM25,Q4,3,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,5.402091576656497,1
+BM25,Q4,4,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,2.686513103069838,0
+BM25,Q4,5,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,2.126752563349186,0
+BM25,Q4,6,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,1.9705569108151106,0
+BM25,Q4,7,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,1.7931178087700008,0
+BM25,Q4,8,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,1.5949188466656716,0
+BM25,Q4,9,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,1.3704530716182717,0
+BM25,Q4,10,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.8891569145950737,0
+BM25,Q5,1,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,11.414901109747166,2
+BM25,Q5,2,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,11.156608702057449,2
+BM25,Q5,3,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,2.6366181877931685,1
+BM25,Q5,4,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,2.5524549691739815,0
+BM25,Q5,5,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,2.3488958326704354,0
+BM25,Q5,6,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,2.2165730761127227,1
+BM25,Q5,7,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,1.9035817913660082,0
+BM25,Q5,8,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,1.718007217971617,0
+BM25,Q5,9,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,1.0714191826629271,0
+BM25,Q5,10,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.96831746161795,0
+Dense,Q1,1,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,0.5539714097976685,2
+Dense,Q1,2,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,0.4979100823402405,0
+Dense,Q1,3,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.43276870250701904,1
+Dense,Q1,4,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,0.41645175218582153,0
+Dense,Q1,5,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.41206204891204834,1
+Dense,Q1,6,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,0.3960563838481903,0
+Dense,Q1,7,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.37922146916389465,0
+Dense,Q1,8,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.3469470143318176,2
+Dense,Q1,9,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,0.33201202750205994,0
+Dense,Q1,10,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,0.3300214409828186,0
+Dense,Q2,1,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.6730889678001404,2
+Dense,Q2,2,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,0.5839576721191406,0
+Dense,Q2,3,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,0.5389277935028076,0
+Dense,Q2,4,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.5311230421066284,1
+Dense,Q2,5,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,0.42293083667755127,0
+Dense,Q2,6,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,0.3635209798812866,1
+Dense,Q2,7,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,0.3120347857475281,0
+Dense,Q2,8,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.2897281050682068,0
+Dense,Q2,9,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.2894294261932373,0
+Dense,Q2,10,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,0.2834184765815735,0
+Dense,Q3,1,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.7239551544189453,2
+Dense,Q3,2,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.5620125532150269,1
+Dense,Q3,3,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,0.5203685760498047,1
+Dense,Q3,4,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.4489877223968506,0
+Dense,Q3,5,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,0.44304871559143066,0
+Dense,Q3,6,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,0.4408377408981323,0
+Dense,Q3,7,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,0.4312092065811157,0
+Dense,Q3,8,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,0.42872655391693115,0
+Dense,Q3,9,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,0.4074542224407196,0
+Dense,Q3,10,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.3193959593772888,0
+Dense,Q4,1,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,0.8509837985038757,2
+Dense,Q4,2,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,0.6116614937782288,1
+Dense,Q4,3,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.5220744013786316,0
+Dense,Q4,4,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.4914860725402832,0
+Dense,Q4,5,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,0.48202231526374817,2
+Dense,Q4,6,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.4074350595474243,0
+Dense,Q4,7,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,0.3806602656841278,0
+Dense,Q4,8,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,0.36565279960632324,0
+Dense,Q4,9,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,0.3506867289543152,0
+Dense,Q4,10,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.30998045206069946,0
+Dense,Q5,1,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,0.6891412734985352,0
+Dense,Q5,2,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,0.6840474009513855,0
+Dense,Q5,3,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,0.6128015518188477,2
+Dense,Q5,4,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,0.6116370558738708,1
+Dense,Q5,5,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.5579811930656433,2
+Dense,Q5,6,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.5161107182502747,0
+Dense,Q5,7,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,0.48411962389945984,0
+Dense,Q5,8,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,0.47743284702301025,0
+Dense,Q5,9,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,0.46987539529800415,1
+Dense,Q5,10,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,0.42044442892074585,0
+Hybrid + Rerank,Q1,1,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,5.27323055267334,2
+Hybrid + Rerank,Q1,2,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,2.8926820755004883,2
+Hybrid + Rerank,Q1,3,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,2.4685146808624268,0
+Hybrid + Rerank,Q1,4,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,1.4889672994613647,0
+Hybrid + Rerank,Q1,5,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,1.3680498600006104,0
+Hybrid + Rerank,Q1,6,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,1.0830018520355225,0
+Hybrid + Rerank,Q1,7,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,-0.4787325859069824,0
+Hybrid + Rerank,Q1,8,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,-2.20603346824646,1
+Hybrid + Rerank,Q1,9,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,-2.451122522354126,1
+Hybrid + Rerank,Q1,10,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,-5.224512100219727,0
+Hybrid + Rerank,Q2,1,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,6.906330585479736,2
+Hybrid + Rerank,Q2,2,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,2.91251277923584,0
+Hybrid + Rerank,Q2,3,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,0.7026321887969971,1
+Hybrid + Rerank,Q2,4,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,-0.10073675215244293,0
+Hybrid + Rerank,Q2,5,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,-0.6569133996963501,0
+Hybrid + Rerank,Q2,6,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,-1.82470703125,0
+Hybrid + Rerank,Q2,7,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,-2.2703380584716797,0
+Hybrid + Rerank,Q2,8,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,-2.669041633605957,1
+Hybrid + Rerank,Q2,9,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,-2.6787052154541016,0
+Hybrid + Rerank,Q2,10,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,-8.54366683959961,0
+Hybrid + Rerank,Q3,1,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,8.110193252563477,2
+Hybrid + Rerank,Q3,2,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.5550268888473511,0
+Hybrid + Rerank,Q3,3,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,0.24790050089359283,1
+Hybrid + Rerank,Q3,4,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,-2.3990840911865234,1
+Hybrid + Rerank,Q3,5,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,-3.689706325531006,0
+Hybrid + Rerank,Q3,6,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,-3.9988036155700684,0
+Hybrid + Rerank,Q3,7,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,-5.492758750915527,0
+Hybrid + Rerank,Q3,8,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,-5.516567230224609,0
+Hybrid + Rerank,Q3,9,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,-5.801390647888184,0
+Hybrid + Rerank,Q3,10,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,-8.172439575195312,0
+Hybrid + Rerank,Q4,1,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,7.173994064331055,2
+Hybrid + Rerank,Q4,2,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,5.446417808532715,2
+Hybrid + Rerank,Q4,3,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,3.5735886096954346,1
+Hybrid + Rerank,Q4,4,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,2.290426015853882,0
+Hybrid + Rerank,Q4,5,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,1.6576147079467773,0
+Hybrid + Rerank,Q4,6,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,1.2748959064483643,0
+Hybrid + Rerank,Q4,7,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,0.42311543226242065,0
+Hybrid + Rerank,Q4,8,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,-0.2920181155204773,0
+Hybrid + Rerank,Q4,9,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,-1.9426690340042114,0
+Hybrid + Rerank,Q4,10,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,-1.9595519304275513,0
+Hybrid + Rerank,Q5,1,D10,Pengaruh Metode Project Based Learning pada Pembelajaran Teknik Komputer dan Jaringan,7.065922737121582,2
+Hybrid + Rerank,Q5,2,D7,Pengaruh Penerapan Metode Creative Learning terhadap Hasil Belajar Administrasi Sistem Jaringan,6.922606945037842,2
+Hybrid + Rerank,Q5,3,D2,Pengembangan Modul Pembelajaran Mata Kuliah Jaringan Komputer Berbasis Cisco Packet Tracer,-0.6819741725921631,1
+Hybrid + Rerank,Q5,4,D3,Pengembangan E-Modul Interaktif pada Mata Kuliah Jaringan Komputer,-1.114797830581665,0
+Hybrid + Rerank,Q5,5,D6,Pengembangan Media Pembelajaran Subnetting IPv4 Berbasis Android,-3.612577199935913,0
+Hybrid + Rerank,Q5,6,D1,Manajemen Jaringan Komputer pada Fakultas Teknik Universitas Negeri Makassar,-3.815138816833496,0
+Hybrid + Rerank,Q5,7,D8,Optimalisasi Manajemen Jaringan pada Laboratorium Komputer melalui Implementasi Remote Installation Services,-6.451888561248779,0
+Hybrid + Rerank,Q5,8,D9,Implementasi Teaching Factory pada Program Keahlian Teknik Komputer dan Jaringan SMK Negeri 5 Makassar,-8.73263168334961,1
+Hybrid + Rerank,Q5,9,D5,Monitoring Jaringan Menggunakan Notifikasi Telegram Fakultas Teknik Universitas Negeri Makassar,-9.8439302444458,0
+Hybrid + Rerank,Q5,10,D4,Analisis Kualitas Jaringan SSO Plasa Telkom Group Makassar Menggunakan Parameter Quality of Service,-10.666862487792969,0
