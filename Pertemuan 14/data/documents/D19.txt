@@ -1,0 +1,5 @@
+Wisuda
+
+Informasi wisuda seperti periode pendaftaran, persyaratan berkas, pembayaran, dan jadwal diumumkan melalui kanal resmi universitas. Mahasiswa memeriksa pengumuman periode berjalan dan memastikan data kelulusan serta identitas telah sesuai. Dataset demo tidak menetapkan tanggal atau biaya wisuda.
+
+Catatan: materi demonstrasi tugas, bukan ketetapan resmi UNM.

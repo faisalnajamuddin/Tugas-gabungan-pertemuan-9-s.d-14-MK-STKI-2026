@@ -1,0 +1,5 @@
+Panduan Pengisian KRS
+
+Kartu Rencana Studi (KRS) adalah rencana mata kuliah yang diambil mahasiswa pada satu semester. Pada simulasi ini, mahasiswa masuk ke portal akademik, memilih mata kuliah sesuai paket dan prasyarat, lalu mengirim KRS untuk persetujuan dosen wali. Jadwal sebenarnya mengikuti kalender akademik resmi.
+
+Catatan: materi demonstrasi tugas, bukan ketetapan resmi UNM.
