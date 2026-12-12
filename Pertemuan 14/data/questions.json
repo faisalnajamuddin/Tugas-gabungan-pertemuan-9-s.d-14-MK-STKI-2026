@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q01",
+    "question": "Apa fungsi Kartu Rencana Studi?",
+    "expected_answer": "Merencanakan mata kuliah yang diambil mahasiswa pada satu semester.",
+    "relevant_doc": "D02"
+  },
+  {
+    "id": "Q02",
+    "question": "Bagaimana alur umum mengisi KRS pada chatbot demo?",
+    "expected_answer": "Masuk portal akademik, pilih mata kuliah sesuai paket dan prasyarat, kirim untuk persetujuan dosen wali.",
+    "relevant_doc": "D02"
+  },
+  {
+    "id": "Q03",
+    "question": "Apa yang dilakukan jika ingin mengubah KRS?",
+    "expected_answer": "Hubungi dosen wali, ubah mata kuliah pada portal selama periode revisi, dan pastikan persetujuan.",
+    "relevant_doc": "D03"
+  },
+  {
+    "id": "Q04",
+    "question": "Bagaimana mengajukan cuti akademik?",
+    "expected_answer": "Ajukan permohonan melalui program studi atau bagian akademik, lampirkan alasan dan dokumen pendukung, lalu tunggu keputusan.",
+    "relevant_doc": "D04"
+  },
+  {
+    "id": "Q05",
+    "question": "Dokumen ini menyebut berapa nominal UKT resmi?",
+    "expected_answer": "Tidak ada nominal UKT resmi yang dicantumkan; periksa tagihan dan pengumuman resmi.",
+    "relevant_doc": "D06"
+  },
+  {
+    "id": "Q06",
+    "question": "Apa kegunaan surat keterangan aktif kuliah?",
+    "expected_answer": "Membuktikan status mahasiswa pada semester berjalan.",
+    "relevant_doc": "D09"
+  },
+  {
+    "id": "Q07",
+    "question": "Siapa yang membantu mahasiswa merencanakan studi dan KRS?",
+    "expected_answer": "Dosen wali.",
+    "relevant_doc": "D11"
+  },
+  {
+    "id": "Q08",
+    "question": "Apa yang harus dilakukan jika nilai pada portal diduga salah?",
+    "expected_answer": "Hubungi dosen pengampu atau program studi dengan menyertakan mata kuliah dan bukti pendukung.",
+    "relevant_doc": "D15"
+  },
+  {
+    "id": "Q09",
+    "question": "Apakah chatbot dapat memberi tanggal dan biaya wisuda resmi?",
+    "expected_answer": "Tidak; dataset demo tidak menetapkan tanggal atau biaya, sehingga mahasiswa harus memeriksa pengumuman resmi.",
+    "relevant_doc": "D19"
+  },
+  {
+    "id": "Q10",
+    "question": "Ke mana pertanyaan administrasi yang tidak ada di dokumen harus diarahkan?",
+    "expected_answer": "Program studi, fakultas, atau unit layanan akademik terkait melalui kontak resmi UNM.",
+    "relevant_doc": "D20"
+  }
+]

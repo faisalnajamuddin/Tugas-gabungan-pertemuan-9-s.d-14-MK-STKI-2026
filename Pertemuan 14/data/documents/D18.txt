@@ -1,0 +1,5 @@
+Bebas Pustaka
+
+Layanan bebas pustaka berkaitan dengan pemeriksaan kewajiban peminjaman atau administrasi perpustakaan sebelum penyelesaian studi. Mahasiswa memeriksa status pinjaman dan mengikuti prosedur perpustakaan. Syarat dan kanal pengajuan harus dikonfirmasi pada perpustakaan UNM.
+
+Catatan: materi demonstrasi tugas, bukan ketetapan resmi UNM.
