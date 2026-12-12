@@ -1,0 +1,10 @@
+query,dokumen,judul,dense,bm25,hanya_dense
+1,1,Pengaruh Penggunaan Kecerdasan Buatan terhadap Prestasi Akademik Mahasiswa,0.632,3.106,False
+1,3,Penerapan Pembelajaran Daring dan Efektivitasnya di Perguruan Tinggi,0.52,0.0,True
+1,10,Dampak Game Edukasi terhadap Minat Belajar Matematika,0.455,3.754,False
+2,4,Strategi Guru Meningkatkan Motivasi Belajar Siswa Sekolah Dasar,0.613,4.256,False
+2,6,Evaluasi Kurikulum Merdeka pada Sekolah Menengah Pertama,0.509,0.0,True
+2,3,Penerapan Pembelajaran Daring dan Efektivitasnya di Perguruan Tinggi,0.484,0.0,True
+3,3,Penerapan Pembelajaran Daring dan Efektivitasnya di Perguruan Tinggi,0.549,0.0,True
+3,7,Efektivitas Bimbingan Skripsi Daring terhadap Ketepatan Waktu Lulus,0.484,3.027,False
+3,1,Pengaruh Penggunaan Kecerdasan Buatan terhadap Prestasi Akademik Mahasiswa,0.48,0.0,True
