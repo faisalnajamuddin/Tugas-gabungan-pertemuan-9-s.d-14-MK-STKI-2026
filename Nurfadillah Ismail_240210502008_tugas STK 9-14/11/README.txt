@@ -1,0 +1,1 @@
+gunakan "berita.zip" di folder sebelumnya "10" sebagai list sumber berita!!!
