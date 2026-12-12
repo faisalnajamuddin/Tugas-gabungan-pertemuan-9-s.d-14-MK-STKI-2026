@@ -1,0 +1,11 @@
+id,pertanyaan,jenis,kunci_jawaban
+1,Berapa ukuran maksimal foto yang diunggah saat registrasi online mahasiswa baru?,ada,Maksimal 1 MB; JPG/PNG; lebar maks 600 px (registrasi hal. 2)
+2,Berapa digit NIK yang harus diisi dan apa yang diisi jika tidak punya NIK?,ada,16 digit; jika tidak punya isi 0 sebanyak 16 digit (registrasi hal. 4-5)
+3,Bagaimana cara mendapatkan kode verifikasi 4 digit saat login registrasi?,ada,Melalui aplikasi Telegram (registrasi hal. 1)
+4,Setelah registrasi online di mana UKT dibayar dan apa langkah sesudahnya?,ada,Bayar di simukt.unm.ac.id lalu login lagi dan klik CETAK KARTU NIM (registrasi hal. 13)
+5,Berapa ukuran margin (batas tepi) pengetikan skripsi?,ada,Atas & kiri 4 cm; bawah & kanan 3 cm (skripsi hal. 19)
+6,Apa jenis dan ukuran huruf yang dipakai untuk menulis skripsi?,ada,Times New Roman 12 pt; judul bab 14 pt (skripsi hal. 18)
+7,Berapa spasi yang dipakai pada naskah skripsi dan bagian mana yang satu spasi?,ada,"Dua spasi; satu spasi untuk abstrak, kutipan langsung, judul tabel/gambar, daftar pustaka (skripsi hal. 19)"
+8,Apa warna sampul skripsi dan jenis kertas yang digunakan?,ada,Kuning emas; HVS 80 g/m2 ukuran A4 (skripsi hal. 15)
+9,Berapa denda keterlambatan pengisian KRS per hari?,tidak_ada,Harus menjawab tidak ada di dokumen
+10,Berapa biaya wisuda di UNM tahun ini?,tidak_ada,Harus menjawab tidak ada di dokumen
